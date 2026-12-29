@@ -1,0 +1,24 @@
+{
+  "name": "TGS2603 SIM",
+  "author": "Bench demo",
+  "pins": [
+    "VCC",
+    "GND",
+    "",
+    "VOUT"
+  ],
+  "display": {
+    "width": 98,
+    "height": 76
+  },
+  "controls": [
+    {
+      "id": "odor",
+      "label": "Waste odor trend (demo units)",
+      "min": 1,
+      "max": 100,
+      "type": "range",
+      "step": 1
+    }
+  ]
+}

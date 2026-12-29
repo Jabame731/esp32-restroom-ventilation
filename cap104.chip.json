@@ -1,0 +1,13 @@
+{
+  "name": "104",
+  "author": "Bench demo",
+  "pins": [
+    "A",
+    "B"
+  ],
+  "display": {
+    "width": 32,
+    "height": 32
+  },
+  "controls": []
+}

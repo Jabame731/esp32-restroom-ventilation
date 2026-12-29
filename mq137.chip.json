@@ -1,0 +1,24 @@
+{
+  "name": "MQ-137 SIM",
+  "author": "Bench demo",
+  "pins": [
+    "VCC",
+    "GND",
+    "DO",
+    "AO"
+  ],
+  "display": {
+    "width": 98,
+    "height": 76
+  },
+  "controls": [
+    {
+      "id": "nh3",
+      "label": "Ammonia trend (demo units)",
+      "min": 1,
+      "max": 100,
+      "type": "range",
+      "step": 1
+    }
+  ]
+}

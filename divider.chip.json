@@ -1,0 +1,15 @@
+{
+  "name": "10k + 10k",
+  "author": "Bench demo",
+  "pins": [
+    "HI",
+    "MID",
+    "GND",
+    ""
+  ],
+  "display": {
+    "width": 108,
+    "height": 34
+  },
+  "controls": []
+}

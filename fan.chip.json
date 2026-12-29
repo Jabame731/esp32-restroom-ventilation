@@ -1,0 +1,14 @@
+{
+  "name": "5V DC FAN",
+  "author": "Bench demo",
+  "pins": [
+    "RED",
+    "BLACK",
+    "",
+    ""
+  ],
+  "display": {
+    "width": 132,
+    "height": 132
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "SHT45  I2C",
+  "author": "Bench demo",
+  "pins": [
+    "VIN",
+    "GND",
+    "SCL",
+    "SDA"
+  ],
+  "display": {
+    "width": 92,
+    "height": 60
+  },
+  "controls": [
+    {
+      "id": "temperature",
+      "label": "Temperature (C)",
+      "min": 0,
+      "max": 50,
+      "type": "range",
+      "step": 1
+    },
+    {
+      "id": "humidity",
+      "label": "Relative humidity (%)",
+      "min": 0,
+      "max": 100,
+      "type": "range",
+      "step": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "SGP41 SIM",
+  "author": "Bench demo",
+  "pins": [
+    "VIN",
+    "GND",
+    "SCL",
+    "SDA"
+  ],
+  "display": {
+    "width": 92,
+    "height": 60
+  },
+  "controls": [
+    {
+      "id": "voc",
+      "label": "VOC index (simulated)",
+      "min": 1,
+      "max": 500,
+      "type": "range",
+      "step": 1
+    },
+    {
+      "id": "nox",
+      "label": "NOx index (simulated)",
+      "min": 1,
+      "max": 500,
+      "type": "range",
+      "step": 1
+    }
+  ]
+}

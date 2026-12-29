@@ -1,0 +1,16 @@
+{
+  "name": "MOSFET + diode",
+  "author": "Bench demo",
+  "pins": [
+    "V+",
+    "GND",
+    "IN",
+    "OUT-",
+    "",
+    "OUT+"
+  ],
+  "display": {
+    "width": 104,
+    "height": 68
+  }
+}

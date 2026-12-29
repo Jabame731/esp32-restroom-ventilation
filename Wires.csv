@@ -1,0 +1,68 @@
+﻿Connection,From,To,Color,Wokwi A,Wokwi B
+1,ESP32 GND.1,Ground G1,black,esp:GND.1,bb:tn.1
+2,ESP32 3V3.2,a1,red,esp:3V3.2,bb:1t.a
+3,ESP32 GND.2,a2,black,esp:GND.2,bb:2t.a
+4,ESP32 GPIO8,a3,blue,esp:8,bb:3t.a
+5,ESP32 GPIO9,a4,purple,esp:9,bb:4t.a
+6,ESP32 GPIO10,a10,green,esp:10,bb:10t.a
+7,b10,Green 330 Ω 1,green,bb:10t.b,r0:1
+8,Green 330 Ω 2,b13,green,r0:2,bb:13t.b
+9,c13,Green LED A,green,bb:13t.c,led0:A
+10,Green LED C,c14,black,led0:C,bb:14t.c
+11,a14,Ground G3,black,bb:14t.a,bb:tn.3
+12,ESP32 GPIO11,a15,red,esp:11,bb:15t.a
+13,b15,Red 330 Ω 1,red,bb:15t.b,r1:1
+14,Red 330 Ω 2,b18,red,r1:2,bb:18t.b
+15,c18,Red LED A,red,bb:18t.c,led1:A
+16,Red LED C,c19,black,led1:C,bb:19t.c
+17,a19,Ground G4,black,bb:19t.a,bb:tn.4
+18,ESP32 GPIO12,a20,yellow,esp:12,bb:20t.a
+19,b20,Yellow 330 Ω 1,yellow,bb:20t.b,r2:1
+20,Yellow 330 Ω 2,b23,yellow,r2:2,bb:23t.b
+21,c23,Yellow LED A,yellow,bb:23t.c,led2:A
+22,Yellow LED C,c24,black,led2:C,bb:24t.c
+23,a24,Ground G5,black,bb:24t.a,bb:tn.5
+24,ESP32 GPIO13,a25,purple,esp:13,bb:25t.a
+25,ESP32 GPIO4,a33,orange,esp:4,bb:33t.a
+26,USB split P1,f4,red,usb:P1,bb:4b.f
+27,USB split G1,f5,black,usb:G1,bb:5b.f
+28,USB split P2,f8,red,usb:P2,bb:8b.f
+29,USB split G2,f9,black,usb:G2,bb:9b.f
+30,h5,Ground G7,black,bb:5b.h,bb:tn.7
+31,g8,Driver V+,red,bb:8b.g,driver:V+
+32,g9,Driver GND,black,bb:9b.g,driver:GND
+33,c25,Driver IN,purple,bb:25t.c,driver:IN
+34,Driver OUT+,Fan RED,red,driver:OUT+,fan:RED
+35,Driver OUT-,Fan BLACK,black,driver:OUT-,fan:BLACK
+36,g4,MQ-137 VCC,red,bb:4b.g,mq:VCC
+37,g5,MQ-137 GND,black,bb:5b.g,mq:GND
+38,MQ-137 AO,a30,orange,mq:AO,bb:30t.a
+39,b25,10 kΩ pull-down 1,gray,bb:25t.b,pull:1
+40,10 kΩ pull-down 2,b28,gray,pull:2,bb:28t.b
+41,a28,Ground G6,black,bb:28t.a,bb:tn.6
+42,a36,Ground G8,black,bb:36t.a,bb:tn.8
+43,Fan bypass A,h8,red,bypass:A,bb:8b.h
+44,Fan bypass B,h9,black,bypass:B,bb:9b.h
+45,MQ filter A,d33,orange,filter:A,bb:33t.d
+46,MQ filter B,d36,black,filter:B,bb:36t.d
+47,MQ divider HI,b30,orange,div:HI,bb:30t.b
+48,MQ divider MID,b33,orange,div:MID,bb:33t.b
+49,MQ divider GND,c36,black,div:GND,bb:36t.c
+50,SHT45 VIN,b1,red,sht:VIN,bb:1t.b
+51,SGP41 VIN,c1,red,sg:VIN,bb:1t.c
+52,SHT45 GND,b2,black,sht:GND,bb:2t.b
+53,SGP41 GND,c2,black,sg:GND,bb:2t.c
+54,SHT45 SDA,b3,blue,sht:SDA,bb:3t.b
+55,SGP41 SDA,c3,blue,sg:SDA,bb:3t.c
+56,SHT45 SCL,b4,purple,sht:SCL,bb:4t.b
+57,SGP41 SCL,c4,purple,sg:SCL,bb:4t.c
+58,ESP32 GPIO5,a43,cyan,esp:5,bb:43t.a
+59,i4,TGS2603 VCC,red,bb:4b.i,tg:VCC
+60,i5,TGS2603 GND,black,bb:5b.i,tg:GND
+61,TGS2603 VOUT,a40,cyan,tg:VOUT,bb:40t.a
+62,TGS divider HI,b40,cyan,td:HI,bb:40t.b
+63,TGS divider MID,b43,cyan,td:MID,bb:43t.b
+64,TGS divider GND,c46,black,td:GND,bb:46t.c
+65,a46,Ground G9,black,bb:46t.a,bb:tn.9
+66,TGS filter A,d43,cyan,tc:A,bb:43t.d
+67,TGS filter B,d46,black,tc:B,bb:46t.d
